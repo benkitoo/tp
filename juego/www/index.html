@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#1b1d3a">
+  <title>Brinco</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <!-- HUD -->
+  <div id="hud" class="hidden">
+    <div class="hud-left">
+      <span class="pill" id="hud-level"></span>
+      <span class="pill"><i class="coin-icon"></i><span id="hud-coins">0/0</span></span>
+      <span class="pill" id="hud-time">0.0s</span>
+    </div>
+    <button id="btn-pause" class="icon-btn" aria-label="Pausa">❚❚</button>
+  </div>
+
+  <!-- Controles táctiles -->
+  <div id="touch" class="hidden">
+    <div class="pad left" id="t-left" aria-label="Izquierda">◀</div>
+    <div class="pad right" id="t-right" aria-label="Derecha">▶</div>
+    <div class="pad jump" id="t-jump" aria-label="Saltar">▲</div>
+  </div>
+
+  <!-- Menú principal -->
+  <section id="screen-menu" class="screen">
+    <h1 class="logo">BRINCO</h1>
+    <p class="tagline">Saltá, juntá monedas y llegá a la meta</p>
+    <div class="buttons">
+      <button class="btn primary" id="btn-play">Jugar</button>
+      <button class="btn" id="btn-levels">Niveles</button>
+      <button class="btn small" id="btn-sound">Sonido: sí</button>
+    </div>
+  </section>
+
+  <!-- Selector de niveles -->
+  <section id="screen-levels" class="screen dim hidden">
+    <h2>Niveles</h2>
+    <div id="level-grid"></div>
+    <button class="btn small" data-go="menu">Volver</button>
+  </section>
+
+  <!-- Pausa -->
+  <section id="screen-pause" class="screen dim hidden">
+    <h2>Pausa</h2>
+    <div class="buttons">
+      <button class="btn primary" id="btn-resume">Continuar</button>
+      <button class="btn" id="btn-restart">Reiniciar nivel</button>
+      <button class="btn small" data-go="menu">Menú</button>
+    </div>
+  </section>
+
+  <!-- Nivel completado -->
+  <section id="screen-win" class="screen dim hidden">
+    <h2 id="win-title">¡Nivel completado!</h2>
+    <div class="stars" id="win-stars"></div>
+    <p id="win-stats"></p>
+    <div class="buttons">
+      <button class="btn primary" id="btn-next">Siguiente</button>
+      <button class="btn" id="btn-again">Repetir</button>
+      <button class="btn small" data-go="levels">Niveles</button>
+    </div>
+  </section>
+
+  <!-- Girar el teléfono -->
+  <div id="rotate">
+    <div class="phone"></div>
+    <p>Girá el teléfono para jugar</p>
+  </div>
+
+  <script src="levels.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

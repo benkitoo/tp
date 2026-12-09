@@ -1,0 +1,25 @@
+{
+  "name": "brinco",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Brinco: juego de plataformas para iPhone (HTML5 + Capacitor)",
+  "scripts": {
+    "dev": "npx --yes serve www -l 8080",
+    "verificar": "node tools/verificar-niveles.js",
+    "icons": "capacitor-assets generate --ios",
+    "sync": "cap sync ios",
+    "ios": "cap sync ios && cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/haptics": "^9.0.0",
+    "@capacitor/ios": "^9.1.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.1.1"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

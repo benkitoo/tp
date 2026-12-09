@@ -1,0 +1,10 @@
+{
+  "appId": "com.benkitoo.brinco",
+  "appName": "Brinco",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never",
+    "backgroundColor": "#1b1d3a",
+    "scrollEnabled": false
+  }
+}
